@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Palmeiras no ge — notícias</title>
+    <link>https://ge.globo.com/futebol/times/palmeiras/</link>
+    <description>Manchetes do Palmeiras publicadas no ge, atualizadas diariamente. Cada item leva à matéria completa na fonte.</description>
+    <language>pt-BR</language>
+    <lastBuildDate>Wed, 23 Dec 2026 18:58:00 -0300</lastBuildDate>
+    <ttl>1440</ttl>
+    <item>
+      <title>Feed ativado: as notícias do Palmeiras no ge chegam aqui</title>
+      <link>https://ge.globo.com/futebol/times/palmeiras/</link>
+      <guid isPermaLink="false">urn:rss-palmeiras-ge:ativacao</guid>
+      <description>Este item some na primeira atualização. A partir dela, o feed traz as manchetes do Palmeiras publicadas no ge, com link para a matéria completa.</description>
+      <pubDate>Wed, 23 Dec 2026 18:58:00 -0300</pubDate>
+      <category>Palmeiras</category>
+    </item>
+  </channel>
+</rss>
