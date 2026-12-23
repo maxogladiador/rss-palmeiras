@@ -1,18 +1,410 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<?xml version='1.0' encoding='utf-8'?>
+<rss version="2.0">
   <channel>
     <title>Palmeiras no ge — notícias</title>
     <link>https://ge.globo.com/futebol/times/palmeiras/</link>
     <description>Manchetes do Palmeiras publicadas no ge, atualizadas diariamente. Cada item leva à matéria completa na fonte.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Wed, 23 Dec 2026 18:58:00 -0300</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 19:10:41 -0300</lastBuildDate>
     <ttl>1440</ttl>
     <item>
-      <title>Feed ativado: as notícias do Palmeiras no ge chegam aqui</title>
-      <link>https://ge.globo.com/futebol/times/palmeiras/</link>
-      <guid isPermaLink="false">urn:rss-palmeiras-ge:ativacao</guid>
-      <description>Este item some na primeira atualização. A partir dela, o feed traz as manchetes do Palmeiras publicadas no ge, com link para a matéria completa.</description>
-      <pubDate>Wed, 23 Dec 2026 18:58:00 -0300</pubDate>
+      <title>Palmeiras acerta com revelação ex-Cruzeiro para o sub-20 e busca atacante do Grêmio</title>
+      <link>https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/23/palmeiras-acerta-com-revelacao-ex-cruzeiro-para-o-sub-20-e-busca-atacante-do-gremio.ghtml</link>
+      <guid isPermaLink="true">https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/23/palmeiras-acerta-com-revelacao-ex-cruzeiro-para-o-sub-20-e-busca-atacante-do-gremio.ghtml</guid>
+      <description>Palmeiras trará atacante da Tanzânia para período de testes em 2027 | Voz do Setorista O Palmeiras tem um acerto para contratar Cauan Baptistella, de 19 anos. Destaque na base do Cruzeiro, o meia está no FC Kharkiv, da Ucrânia, e chegará ao clube por empréstimo para o sub-20, que também negocia…</description>
+      <pubDate>Wed, 23 Dec 2026 21:00:01 +0000</pubDate>
+      <category>Palmeiras</category>
+    </item>
+    <item>
+      <title>Conmebol divulga premiação de R$ 193 milhões ao Palmeiras por título da Libertadores</title>
+      <link>https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/23/conmebol-divulga-premiacao-de-r-193-milhoes-ao-palmeiras-por-titulo-da-libertadores.ghtml</link>
+      <guid isPermaLink="true">https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/23/conmebol-divulga-premiacao-de-r-193-milhoes-ao-palmeiras-por-titulo-da-libertadores.ghtml</guid>
+      <description>Palmeiras comemora o tetra na Libertadores A Conmebol divulgou os valores finais das premiações pelas competições de 2026. Entre elas, a do Palmeiras, que receberá US$ 34,27 milhões pela campanha de campeão da Libertadores. Ou seja, cerca de R$ 193,8 milhões na cotação atual. + Siga o ge Palmeiras…</description>
+      <pubDate>Wed, 23 Dec 2026 17:33:05 +0000</pubDate>
+      <category>Palmeiras</category>
+    </item>
+    <item>
+      <title>Palmeiras trará atacante da Tanzânia para período de testes no início de 2027; saiba detalhes</title>
+      <link>https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/23/palmeiras-trara-atacante-da-tanzania-para-periodo-de-testes-no-inicio-de-2027-saiba-detalhes.ghtml</link>
+      <guid isPermaLink="true">https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/23/palmeiras-trara-atacante-da-tanzania-para-periodo-de-testes-no-inicio-de-2027-saiba-detalhes.ghtml</guid>
+      <description>Palmeiras trará atacante da Tanzânia para período de testes em 2027 | Voz do Setorista O Palmeiras receberá Juma Abushiri no início de 2027 para um período de testes. O atacante de 18 anos, nascido na Tanzânia, recebeu visto para viajar ao Brasil e deve chegar em fevereiro. + Siga o ge Palmeiras no…</description>
+      <pubDate>Wed, 23 Dec 2026 14:00:00 +0000</pubDate>
+      <category>Palmeiras</category>
+    </item>
+    <item>
+      <title>Palmeiras descarta vender Vitor Roque e quer recuperar o atacante</title>
+      <link>https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/23/palmeiras-descarta-vender-vitor-roque-e-quer-recuperar-atacante.ghtml</link>
+      <guid isPermaLink="true">https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/23/palmeiras-descarta-vender-vitor-roque-e-quer-recuperar-atacante.ghtml</guid>
+      <description>Palmeiras descarta negociar Vitor Roque e quer recuperar atacante em 2027 Vitor Roque enfrentou uma temporada marcada por lesões e queda de rendimento. Tanto que ele classificou 2026 como um ano de desafios no Palmeiras. O atacante de 21 anos, contudo, está nos planos do clube para 2027. O…</description>
+      <pubDate>Wed, 23 Dec 2026 07:00:01 +0000</pubDate>
+      <category>Palmeiras</category>
+    </item>
+    <item>
+      <title>Kate Tapia diz que deixa Palmeiras de cabeça erguida: "Não apago uma história"</title>
+      <link>https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/22/kate-tapia-diz-que-deixa-palmeiras-de-cabeca-erguida-nao-apago-uma-historia.ghtml</link>
+      <guid isPermaLink="true">https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/22/kate-tapia-diz-que-deixa-palmeiras-de-cabeca-erguida-nao-apago-uma-historia.ghtml</guid>
+      <description>Kate Tapia não ficará no Palmeiras para temporada de 2027 Kate Tapia se despediu do Palmeiras nesta terça-feira. Depois de quatro anos no clube, a goleira de 33 anos não renovou o contrato e diz que deixa a equipe de cabeça erguida. A atleta vinha como titular absoluta nas últimas temporadas, sendo…</description>
+      <pubDate>Tue, 22 Dec 2026 21:52:31 +0000</pubDate>
+      <category>Palmeiras</category>
+    </item>
+    <item>
+      <title>Palmeiras é o clube com mais convocados para seleções de base do Brasil pelo décimo ano seguido</title>
+      <link>https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/22/palmeiras-e-o-clube-com-mais-convocados-para-selecoes-de-base-do-brasil-pelo-decimo-ano-seguido.ghtml</link>
+      <guid isPermaLink="true">https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/22/palmeiras-e-o-clube-com-mais-convocados-para-selecoes-de-base-do-brasil-pelo-decimo-ano-seguido.ghtml</guid>
+      <description>O que falta para o Palmeiras fechar a contratação de Lucas Barbosa? Central explica O Palmeiras chegou ao décimo ano consecutivo como o clube que mais cedeu jogadores para as seleções de base do Brasil. Somando sub-15, sub-17 e sub-20, 23 jogadores do Verdão representaram a equipe nacional em 2026.…</description>
+      <pubDate>Tue, 22 Dec 2026 19:58:51 +0000</pubDate>
+      <category>Palmeiras</category>
+    </item>
+    <item>
+      <title>Jefté, do Palmeiras, decide ir ao CAS para reduzir suspensão de dois anos por doping; entenda o caso</title>
+      <link>https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/22/jefte-do-palmeiras-decide-ir-ao-cas-para-reduzir-suspensao-de-dois-anos-por-doping-entenda-o-caso.ghtml</link>
+      <guid isPermaLink="true">https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/22/jefte-do-palmeiras-decide-ir-ao-cas-para-reduzir-suspensao-de-dois-anos-por-doping-entenda-o-caso.ghtml</guid>
+      <description>Jefté vai à Corte Arbitral do Esporte para recorrer da suspensão por testar positivo em exame antidoping. O lateral-esquerdo do Palmeiras foi punido por dois anos pelo Tribunal de Justiça Desportiva Antidopagem (TJD-AD) e entrará com ação no órgão que fica na Suíça para redução da pena. Abel…</description>
+      <pubDate>Tue, 22 Dec 2026 18:44:01 +0000</pubDate>
+      <category>Palmeiras</category>
+    </item>
+    <item>
+      <title>A caminho do Palmeiras, Lucas Barbosa encontra Ademir da Guia: "Prazer em te conhecer, ídolo"</title>
+      <link>https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/22/a-caminho-do-palmeiras-lucas-barbosa-encontra-ademir-da-guia-prazer-em-te-conhecer-idolo.ghtml</link>
+      <guid isPermaLink="true">https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/22/a-caminho-do-palmeiras-lucas-barbosa-encontra-ademir-da-guia-prazer-em-te-conhecer-idolo.ghtml</guid>
+      <description>O que falta para o Palmeiras fechar a contratação de Lucas Barbosa? Central explica Perto de ser reforço do Palmeiras, Lucas Barbosa compartilhou nas redes sociais um encontro com o ídolo alviverde Ademir da Guia, de 84 anos. O jogador passou por exames nesta terça-feira para assinar contrato de…</description>
+      <pubDate>Tue, 22 Dec 2026 17:27:45 +0000</pubDate>
+      <category>Palmeiras</category>
+    </item>
+    <item>
+      <title>Supercopa do Brasil: final entre Flamengo e Palmeiras será em Brasília</title>
+      <link>https://ge.globo.com/futebol/supercopa-do-brasil/noticia/2026/12/22/supercopa-do-brasil-final-entre-flamengo-e-palmeiras-sera-em-brasilia-e-tem-data-definida.ghtml</link>
+      <guid isPermaLink="true">https://ge.globo.com/futebol/supercopa-do-brasil/noticia/2026/12/22/supercopa-do-brasil-final-entre-flamengo-e-palmeiras-sera-em-brasilia-e-tem-data-definida.ghtml</guid>
+      <description>Ingressos para a Supercopa do Brasil em Brasília abrem nesta quinta-feira (15/01) A Supercopa do Brasil será no dia 24 de janeiro no Estádio Mané Garrincha, em Brasília. A CBF anunciou a decisão nesta terça-feira para o confronto entre Flamengo e Palmeiras, os campeões do Brasileirão e da Copa do…</description>
+      <pubDate>Tue, 22 Dec 2026 16:39:59 +0000</pubDate>
+      <category>Palmeiras</category>
+    </item>
+    <item>
+      <title>Paulistão 2027: veja datas, horários e onde assistir aos jogos da primeira fase</title>
+      <link>https://ge.globo.com/sp/futebol/campeonato-paulista/noticia/2026/12/22/paulistao-2027-veja-datas-horarios-e-onde-assistir-aos-jogos-da-primeira-fase.ghtml</link>
+      <guid isPermaLink="true">https://ge.globo.com/sp/futebol/campeonato-paulista/noticia/2026/12/22/paulistao-2027-veja-datas-horarios-e-onde-assistir-aos-jogos-da-primeira-fase.ghtml</guid>
+      <description>Federação Paulista divulga tabela da primeira fase do Paulistão 2027 A Federação Paulista de Futebol (FPF) detalhou datas, horários e locais das rodadas da primeira fase do Campeonato Paulista de 2027. A competição terá início no sábado, dia 9 de janeiro e final prevista para 7 de março. O…</description>
+      <pubDate>Tue, 22 Dec 2026 16:17:31 +0000</pubDate>
+      <category>Palmeiras</category>
+    </item>
+    <item>
+      <title>Palmeiras tem o maior número de lesões em uma temporada desde a pandemia</title>
+      <link>https://ge.globo.com/gato-mestre/noticia/2026/12/22/palmeiras-tem-o-maior-numero-de-lesoes-em-uma-temporada-desde-a-pandemia.ghtml</link>
+      <guid isPermaLink="true">https://ge.globo.com/gato-mestre/noticia/2026/12/22/palmeiras-tem-o-maior-numero-de-lesoes-em-uma-temporada-desde-a-pandemia.ghtml</guid>
+      <description>Palmeiras vence Jacuipense, mas perde Vitor Roque por lesão O ano de títulos do Campeonato Paulista, da Copa do Brasil e da Libertadores custou um preço ao Palmeiras. A temporada de 2026 foi a de maior número de lesões do clube desde a pandemia. Ao todo, foram 32 problemas médicos durante o ano.…</description>
+      <pubDate>Tue, 22 Dec 2026 14:49:48 +0000</pubDate>
+      <category>Palmeiras</category>
+    </item>
+    <item>
+      <title>Lucas Barbosa passa por exames nesta terça-feira para assinar com o Palmeiras</title>
+      <link>https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/22/lucas-barbosa-passa-por-exames-nesta-terca-feira-para-assinar-com-palmeiras.ghtml</link>
+      <guid isPermaLink="true">https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/22/lucas-barbosa-passa-por-exames-nesta-terca-feira-para-assinar-com-palmeiras.ghtml</guid>
+      <description>Cahê Mota: Lucas Barbosa está fazendo exames médicos para assinar com o Palmeiras Lucas Barbosa passa por exames nesta terça-feira para assinar contrato de cinco temporadas com o Palmeiras. O atacante de 25 anos chega do Bragantino em uma operação que envolve o pagamento de cerca de 7 milhões de…</description>
+      <pubDate>Tue, 22 Dec 2026 14:15:01 +0000</pubDate>
+      <category>Palmeiras</category>
+    </item>
+    <item>
+      <title>Joia 2027: reforço de R$ 3 milhões, Fabiano encanta Abel em treinos e vira nova aposta no Palmeiras</title>
+      <link>https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/22/joia-2027-reforco-de-r-3-milhoes-fabiano-encanta-abel-em-treinos-e-vira-nova-aposta-no-palmeiras.ghtml</link>
+      <guid isPermaLink="true">https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/22/joia-2027-reforco-de-r-3-milhoes-fabiano-encanta-abel-em-treinos-e-vira-nova-aposta-no-palmeiras.ghtml</guid>
+      <description>Veja gol de Fabiano pelo time sub-20 do Palmeiras Captado para o time sub-20 do Palmeiras em março, Fabiano precisou de seis meses para conquistar Abel Ferreira e sua comissão técnica. Depois de encantar o comandante nos treinos, o atacante de 19 anos acertou um contrato de longa duração e deve ser…</description>
+      <pubDate>Tue, 22 Dec 2026 14:00:00 +0000</pubDate>
+      <category>Palmeiras</category>
+    </item>
+    <item>
+      <title>Em meio ao interesse do Palmeiras, Fluminense prioriza a permanência de Martinelli</title>
+      <link>https://ge.globo.com/futebol/times/fluminense/noticia/2026/12/22/em-meio-ao-interesse-do-palmeiras-fluminense-prioriza-a-permanencia-de-martinelli.ghtml</link>
+      <guid isPermaLink="true">https://ge.globo.com/futebol/times/fluminense/noticia/2026/12/22/em-meio-ao-interesse-do-palmeiras-fluminense-prioriza-a-permanencia-de-martinelli.ghtml</guid>
+      <description>Presidente diz que Fluminense não deve investir forte, mas não vai desmanchar o time O nome de Martinelli, do Fluminense, voltou a ser ventilado no Palmeiras, após as negociações com Danilo, do Botafogo, se estenderem mais que o esperado. Em busca de um camisa oito para o elenco, o clube paulista…</description>
+      <pubDate>Tue, 22 Dec 2026 07:00:00 +0000</pubDate>
+      <category>Palmeiras</category>
+    </item>
+    <item>
+      <title>Entenda por que Palmeiras projeta R$ 442 milhões em vendas para 2027 e quem pode garantir bolada</title>
+      <link>https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/22/entenda-por-que-palmeiras-projeta-r-442-milhoes-em-vendas-para-2027-e-quem-pode-garantir-bolada.ghtml</link>
+      <guid isPermaLink="true">https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/22/entenda-por-que-palmeiras-projeta-r-442-milhoes-em-vendas-para-2027-e-quem-pode-garantir-bolada.ghtml</guid>
+      <description>Voz do Setorista: entenda por que Palmeiras projeta R$ 442 milhões em vendas para 2027 O Palmeiras teve seu orçamento para 2027 aprovado em reunião do Conselho Deliberativo, na noite de segunda-feira. Com R$ 1,3 bilhão projetados em receitas para o próximo ano, a principal fonte de renda é a venda…</description>
+      <pubDate>Tue, 22 Dec 2026 07:00:00 +0000</pubDate>
+      <category>Palmeiras</category>
+    </item>
+    <item>
+      <title>Palmeiras tem a craque do Paulistão Feminino e domina seleção do torneio; veja lista</title>
+      <link>https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/21/palmeiras-tem-a-craque-do-paulistao-feminino-e-domina-selecao-do-torneio-veja-lista.ghtml</link>
+      <guid isPermaLink="true">https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/21/palmeiras-tem-a-craque-do-paulistao-feminino-e-domina-selecao-do-torneio-veja-lista.ghtml</guid>
+      <description>Ferroviária 1 x 3 Palmeiras | Gols | Final | Jogo 2 | Paulistão Feminino 2026 O Palmeiras dominou a seleção do Paulistão Feminino, em evento organizado pela Federação Paulista de Futebol (FPF) na noite desta segunda-feira, em São Paulo. Campeão do estadual, o Verdão colocou quatro atletas na lista…</description>
+      <pubDate>Tue, 22 Dec 2026 01:20:06 +0000</pubDate>
+      <category>Palmeiras</category>
+    </item>
+    <item>
+      <title>Conselho do Palmeiras aprova orçamento de 2027 com R$ 1,3 bilhão em receitas e superávit</title>
+      <link>https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/21/conselho-do-palmeiras-aprova-orcamento-de-2027-com-r-13-bilhao-em-receitas-e-superavit.ghtml</link>
+      <guid isPermaLink="true">https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/21/conselho-do-palmeiras-aprova-orcamento-de-2027-com-r-13-bilhao-em-receitas-e-superavit.ghtml</guid>
+      <description>Palmeiras chega ao limite e descarta aumentar proposta por Danilo do Botafogo O Conselho Deliberativo (CD) do Palmeiras aprovou na noite desta segunda-feira, por unanimidade, o orçamento de 2027. A reunião na sede social teve 204 presentes. O clube projeta uma arrecadação de R$ 1,3 bilhão no…</description>
+      <pubDate>Tue, 22 Dec 2026 00:27:09 +0000</pubDate>
+      <category>Palmeiras</category>
+    </item>
+    <item>
+      <title>Empresário cita proposta do Napoli por Giay e diz que San Lorenzo quer vender percentual ao Palmeiras</title>
+      <link>https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/21/empresario-cita-proposta-do-napoli-por-giay-e-diz-que-san-lorenzo-quer-vender-percentual-ao-palmeiras.ghtml</link>
+      <guid isPermaLink="true">https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/21/empresario-cita-proposta-do-napoli-por-giay-e-diz-que-san-lorenzo-quer-vender-percentual-ao-palmeiras.ghtml</guid>
+      <description>Giay e Flaco López, amigos e artilheiros em 2026, a dupla carisma do Palmeiras Leo Rodriguez, empresário de Giay, revelou que o San Lorenzo tentou vender os 25% que possui dos direitos econômicos do lateral para o Palmeiras, que recusou a proposta. A equipe argentina fez o contato diante do cenário…</description>
+      <pubDate>Mon, 21 Dec 2026 20:31:37 +0000</pubDate>
+      <category>Palmeiras</category>
+    </item>
+    <item>
+      <title>Entenda o que falta para o Palmeiras finalizar negociação com Bragantino por Lucas Barbosa</title>
+      <link>https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/21/entenda-o-que-falta-para-o-palmeiras-finalizar-negociacao-com-bragantino-por-lucas-barbosa.ghtml</link>
+      <guid isPermaLink="true">https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/21/entenda-o-que-falta-para-o-palmeiras-finalizar-negociacao-com-bragantino-por-lucas-barbosa.ghtml</guid>
+      <description>Veja gols e outros lances de Lucas Barbosa, meia-atacante na mira do Palmeiras Palmeiras e Bragantino já chegaram a um acordo na negociação envolvendo Lucas Barbosa e Erick Belé, mas restam etapas para que a transferência seja oficializada. O atacante deve ser o primeiro reforço do Verdão para…</description>
+      <pubDate>Mon, 21 Dec 2026 16:31:25 +0000</pubDate>
+      <category>Palmeiras</category>
+    </item>
+    <item>
+      <title>Técnico do Palmeiras feminino retoma carreira após transplante de fígado e leva primeiro título</title>
+      <link>https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/21/tecnico-do-palmeiras-feminino-retoma-carreira-apos-transplante-de-figado-e-leva-primeiro-titulo.ghtml</link>
+      <guid isPermaLink="true">https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/21/tecnico-do-palmeiras-feminino-retoma-carreira-apos-transplante-de-figado-e-leva-primeiro-titulo.ghtml</guid>
+      <description>Ferroviária 1 x 3 Palmeiras | Melhores momentos | Final | Jogo 2 | Paulistão Feminino 2026 A conquista do Paulista Feminino pelo Palmeiras, neste domingo, teve um significado especial para Bruno Proton. Pouco mais de três anos depois de passar por um transplante de fígado, o auxiliar das…</description>
+      <pubDate>Mon, 21 Dec 2026 11:00:01 +0000</pubDate>
+      <category>Palmeiras</category>
+    </item>
+    <item>
+      <title>Do campo à arena: Khellven, do Palmeiras, reencontra as raízes em vaquejada durante as férias</title>
+      <link>https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/21/do-campo-a-arena-khellven-do-palmeiras-reencontra-as-raizes-em-vaquejada-durante-as-ferias.ghtml</link>
+      <guid isPermaLink="true">https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/21/do-campo-a-arena-khellven-do-palmeiras-reencontra-as-raizes-em-vaquejada-durante-as-ferias.ghtml</guid>
+      <description>Khellven participa de vaquejada durante férias Enquanto aproveita o período de férias, Khellven, do Palmeiras, tem encontrado nas arenas de vaquejada uma maneira de descansar e se desconectar da rotina no futebol. O lateral-direito está em União dos Palmares, em Alagoas, ao lado da mulher e do…</description>
+      <pubDate>Mon, 21 Dec 2026 07:00:01 +0000</pubDate>
+      <category>Palmeiras</category>
+    </item>
+    <item>
+      <title>Palmeiras leva prêmio milionário por título do Paulistão Feminino; veja valor</title>
+      <link>https://ge.globo.com/sp/ribeirao-preto-e-regiao/futebol/futebol-feminino/paulista-feminino/noticia/2026/12/20/palmeiras-leva-premio-milionario-por-titulo-do-paulistao-feminino-veja-valor.ghtml</link>
+      <guid isPermaLink="true">https://ge.globo.com/sp/ribeirao-preto-e-regiao/futebol/futebol-feminino/paulista-feminino/noticia/2026/12/20/palmeiras-leva-premio-milionario-por-titulo-do-paulistao-feminino-veja-valor.ghtml</guid>
+      <description>Ferroviária 1 x 3 Palmeiras | Melhores momentos | Final | Jogo 2 | Paulistão Feminino 2026 O Palmeiras recebeu uma premiação milionária ao conquistar o Paulistão Feminino na tarde deste domingo, em Araraquara (SP). O título veio após vitória por 3 a 1 sobre a Ferroviária, na Fonte Luminosa, após…</description>
+      <pubDate>Sun, 20 Dec 2026 21:07:48 +0000</pubDate>
+      <category>Palmeiras</category>
+    </item>
+    <item>
+      <title>Palmeiras se torna maior campeão do Paulistão Feminino; veja lista</title>
+      <link>https://ge.globo.com/sp/campinas-e-regiao/futebol/futebol-feminino/paulista-feminino/noticia/2026/12/20/palmeiras-se-torna-maior-campeao-do-paulistao-feminino-veja-lista.ghtml</link>
+      <guid isPermaLink="true">https://ge.globo.com/sp/campinas-e-regiao/futebol/futebol-feminino/paulista-feminino/noticia/2026/12/20/palmeiras-se-torna-maior-campeao-do-paulistao-feminino-veja-lista.ghtml</guid>
+      <description>Ferroviária 1 x 3 Palmeiras | Gols | Final | Jogo 2 | Paulistão Feminino 2026 O Palmeiras chegou ao quinto título do Campeonato Paulista Feminino - o terceiro consecutivo - na tarde deste domingo. Com a vitória sobre a Ferroviária por 3 a 1, em Araraquara (SP), as Palestrinas ficaram com a taça…</description>
+      <pubDate>Sun, 20 Dec 2026 21:05:35 +0000</pubDate>
+      <category>Palmeiras</category>
+    </item>
+    <item>
+      <title>Palmeiras no Brasileirão 2027: veja quando o time estreia, as datas dos clássicos e a reta final</title>
+      <link>https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/20/palmeiras-no-brasileirao-2027-veja-quando-o-time-estreia-as-datas-dos-classicos-e-a-reta-final.ghtml</link>
+      <guid isPermaLink="true">https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/20/palmeiras-no-brasileirao-2027-veja-quando-o-time-estreia-as-datas-dos-classicos-e-a-reta-final.ghtml</guid>
+      <description>Doping, contratação de R$ 45 Milhões e novo camisa 8: as últimas do Palmeiras O Palmeiras conheceu no último sábado a tabela básica da próxima edição do Campeonato Brasileiro. O torneio será disputado entre janeiro e dezembro, com pausa entre os dias 24 de junho e 25 de julho para a Copa do Mundo…</description>
+      <pubDate>Sun, 20 Dec 2026 19:00:00 +0000</pubDate>
+      <category>Palmeiras</category>
+    </item>
+    <item>
+      <title>Bruno Rodrigues desabafa em saída do Palmeiras: "Momentos mais difíceis da minha carreira"</title>
+      <link>https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/20/bruno-rodrigues-desabafa-em-saida-do-palmeiras-momentos-mais-dificeis-da-minha-carreira.ghtml</link>
+      <guid isPermaLink="true">https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/20/bruno-rodrigues-desabafa-em-saida-do-palmeiras-momentos-mais-dificeis-da-minha-carreira.ghtml</guid>
+      <description>Doping, contratação de R$ 45 Milhões e novo camisa 8: as últimas do Palmeiras Bruno Rodrigues fez um desabafo ao se despedir do Palmeiras. O atacante, que defendeu o Cruzeiro por empréstimo em 2026, acertou sua transferência em definitivo para o Grêmio e encerrou a passagem pelo Verdão após duas…</description>
+      <pubDate>Sun, 20 Dec 2026 16:51:55 +0000</pubDate>
+      <category>Palmeiras</category>
+    </item>
+    <item>
+      <title>Flaco tem melhor temporada de um artilheiro do Palmeiras desde o ano mágico de Barcos</title>
+      <link>https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/20/flaco-tem-melhor-temporada-de-um-artilheiro-do-palmeiras-desde-o-ano-magico-de-barcos.ghtml</link>
+      <guid isPermaLink="true">https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/20/flaco-tem-melhor-temporada-de-um-artilheiro-do-palmeiras-desde-o-ano-magico-de-barcos.ghtml</guid>
+      <description>Na saída da Academia de Futebol, Flaco López analisa temporada vitoriosa do Palmeiras Flaco López encerrou a temporada de 2026 com números que não eram alcançados por um jogador do Palmeiras desde o ano mágico de outro argentino: Hernán Barcos, em 2012. Naquela temporada, Barcos marcou 28 gols com…</description>
+      <pubDate>Sun, 20 Dec 2026 07:00:00 +0000</pubDate>
+      <category>Palmeiras</category>
+    </item>
+    <item>
+      <title>Ferroviária x Palmeiras na final do Paulistão Feminino: onde assistir ao vivo e horário</title>
+      <link>https://ge.globo.com/sp/ribeirao-preto-e-regiao/futebol/futebol-feminino/paulista-feminino/noticia/2026/12/20/palmeiras-x-ferroviaria-na-final-do-paulistao-feminino-onde-assistir-ao-vivo-e-horario.ghtml</link>
+      <guid isPermaLink="true">https://ge.globo.com/sp/ribeirao-preto-e-regiao/futebol/futebol-feminino/paulista-feminino/noticia/2026/12/20/palmeiras-x-ferroviaria-na-final-do-paulistao-feminino-onde-assistir-ao-vivo-e-horario.ghtml</guid>
+      <description>Ferroviária e Palmeiras se preparam para decisão do Campeonato Paulista Feminino Ferroviária e Palmeiras se enfrentam neste domingo, às 15h30 (de Brasília), pela partida de volta da final do Campeonato Paulista Feminino de 2026. O palco da partida será a Arena da Fonte Luminosa, em Araraquara (SP).…</description>
+      <pubDate>Sun, 20 Dec 2026 07:00:00 +0000</pubDate>
+      <category>Palmeiras</category>
+    </item>
+    <item>
+      <title>Brasileirão 2027: CBF divulga tabela</title>
+      <link>https://ge.globo.com/futebol/brasileirao-serie-a/noticia/2026/12/19/brasileirao-2027-cbf-divulga-tabela.ghtml</link>
+      <guid isPermaLink="true">https://ge.globo.com/futebol/brasileirao-serie-a/noticia/2026/12/19/brasileirao-2027-cbf-divulga-tabela.ghtml</guid>
+      <description>CBF divulga regulamento do Brasileirão 2027 A CBF divulgou neste sábado, a tabela básica das 38 rodadas do Campeonato Brasileiro de 2027. Assim como ocorreu em 2026, o torneio será disputado de janeiro a dezembro. A competição será interrompida entre 17 de junho e 28 de julho para a disputa da Copa…</description>
+      <pubDate>Sat, 19 Dec 2026 21:10:10 +0000</pubDate>
+      <category>Palmeiras</category>
+    </item>
+    <item>
+      <title>Grêmio acerta a contratação de Bruno Rodrigues, do Palmeiras</title>
+      <link>https://ge.globo.com/rs/futebol/noticia/2026/12/19/gremio-acerta-a-contratacao-de-bruno-rodrigues-do-palmeiras.ghtml</link>
+      <guid isPermaLink="true">https://ge.globo.com/rs/futebol/noticia/2026/12/19/gremio-acerta-a-contratacao-de-bruno-rodrigues-do-palmeiras.ghtml</guid>
+      <description>Veja os nomes do radar do Grêmio para reforçar o ataque O Grêmio acertou neste sábado a contratação do atacante Bruno Rodrigues. O jogador pertence ao Palmeiras e estava emprestado ao Cruzeiro em 2026. O jogador assina em definitivo com o clube gaúcho até 2029. O vínculo com o Palmeiras ia até o…</description>
+      <pubDate>Sat, 19 Dec 2026 19:45:14 +0000</pubDate>
+      <category>Palmeiras</category>
+    </item>
+    <item>
+      <title>Bastidores: Palmeiras optou por suspender salários de Jefté desde teste positivo em antidoping</title>
+      <link>https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/19/bastidores-palmeiras-optou-por-suspender-salarios-de-jefte-desde-teste-positivo-em-antidoping.ghtml</link>
+      <guid isPermaLink="true">https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/19/bastidores-palmeiras-optou-por-suspender-salarios-de-jefte-desde-teste-positivo-em-antidoping.ghtml</guid>
+      <description>Camila Alves detalha planejamento do Palmeiras para início da temporada de 2027 O Palmeiras não apresentou defesa e suspendeu os pagamentos de Jefté desde outubro, logo após o anúncio do teste positivo em um exame antidoping. O lateral-esquerdo foi punido com dois anos de suspensão no Tribunal de…</description>
+      <pubDate>Sat, 19 Dec 2026 16:46:30 +0000</pubDate>
+      <category>Palmeiras</category>
+    </item>
+    <item>
+      <title>Palmeiras acerta saída de Felipe Teresa para o Juventude; veja detalhes</title>
+      <link>https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/19/palmeiras-acerta-saida-de-felipe-teresa-para-o-juventude-veja-detalhes.ghtml</link>
+      <guid isPermaLink="true">https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/19/palmeiras-acerta-saida-de-felipe-teresa-para-o-juventude-veja-detalhes.ghtml</guid>
+      <description>Palmeiras entende que esticou a corda por Danilo: "Bola está com o Botafogo" Felipe Teresa, de 20 anos, vai defender o Juventude a partir da próxima temporada. Afastado e prestes a ultrapassar a idade limite do Palmeiras sub-20, o jogador seguirá para o clube gaúcho, que disputará a Série A do…</description>
+      <pubDate>Sat, 19 Dec 2026 13:47:00 +0000</pubDate>
+      <category>Palmeiras</category>
+    </item>
+    <item>
+      <title>Raio-x de Abel Ferreira: números, títulos e o aproveitamento do técnico no Palmeiras</title>
+      <link>https://ge.globo.com/gato-mestre/noticia/2026/12/19/raio-x-de-abel-ferreira-numeros-titulos-e-o-aproveitamento-do-tecnico-no-palmeiras.ghtml</link>
+      <guid isPermaLink="true">https://ge.globo.com/gato-mestre/noticia/2026/12/19/raio-x-de-abel-ferreira-numeros-titulos-e-o-aproveitamento-do-tecnico-no-palmeiras.ghtml</guid>
+      <description>Gato Mestre traça o perfil estatístico de Abel Ferreira no comando do Palmeiras O futebol brasileiro tem personagens de muito peso nesta década - de 2021 para cá. Se uma pesquisa for feita sobre quem é o maior nome desse período, alguns certamente serão citados. Casos de Arrascaeta, Hulk, Gabigol e…</description>
+      <pubDate>Sat, 19 Dec 2026 11:00:00 +0000</pubDate>
+      <category>Palmeiras</category>
+    </item>
+    <item>
+      <title>Martinelli na mira? Palmeiras mapeia opções e faz contatos em meio a impasse por Danilo</title>
+      <link>https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/19/martinelli-na-mira-palmeiras-mapeia-opcoes-e-faz-contatos-em-meio-a-impasse-por-danilo.ghtml</link>
+      <guid isPermaLink="true">https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/19/martinelli-na-mira-palmeiras-mapeia-opcoes-e-faz-contatos-em-meio-a-impasse-por-danilo.ghtml</guid>
+      <description>Danilo, Lucas Barbosa e saídas; veja o Palmeiras no mercado | Voz do Setorista Palmeiras O Palmeiras mapeia e inicia contatos com opções de meio-campistas no mercado caso a negociação por Danilo, do Botafogo, que é o foco do clube para 2027, não tenha um desfecho positivo. O cenário é diferente do…</description>
+      <pubDate>Sat, 19 Dec 2026 07:00:00 +0000</pubDate>
+      <category>Palmeiras</category>
+    </item>
+    <item>
+      <title>Palmeiras acerta compra de Lucas Barbosa e cede Erick Belé ao Bragantino</title>
+      <link>https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/18/palmeiras-acerta-compra-de-lucas-barbosa-do-bragantino.ghtml</link>
+      <guid isPermaLink="true">https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/18/palmeiras-acerta-compra-de-lucas-barbosa-do-bragantino.ghtml</guid>
+      <description>Veja gols e outros lances de Lucas Barbosa, meia-atacante na mira do Palmeiras O Palmeiras acertou nesta sexta-feira a compra de Lucas Barbosa, meia do Bragantino. O clube paulista vai pagar cerca de R$ 45 milhões por 80% dos direitos econômicos. O Bragantino receberá ainda o jovem atacante Erick…</description>
+      <pubDate>Sat, 19 Dec 2026 00:24:34 +0000</pubDate>
+      <category>Palmeiras</category>
+    </item>
+    <item>
+      <title>Palmeiras anuncia renovações de contrato de Kauan Lima, Larson e Heittor</title>
+      <link>https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/18/palmeiras-anuncia-renovacoes-de-contrato-de-kauan-lima-larson-e-heittor.ghtml</link>
+      <guid isPermaLink="true">https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/18/palmeiras-anuncia-renovacoes-de-contrato-de-kauan-lima-larson-e-heittor.ghtml</guid>
+      <description>Camila Alves detalha planejamento do Palmeiras para início da temporada de 2027 O Palmeiras oficializou nesta sexta-feira a renovação de três jogadores da base que devem reforçar o elenco profissional ao longo do Campeonato Paulista de 2027. São eles: o goleiro Kauan Lima, o volante Larson e o…</description>
+      <pubDate>Fri, 18 Dec 2026 23:57:30 +0000</pubDate>
+      <category>Palmeiras</category>
+    </item>
+    <item>
+      <title>Jefté, do Palmeiras, é suspenso por dois anos por testar positivo em exame antidoping</title>
+      <link>https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/18/jefte-do-palmeiras-e-suspenso-por-dois-anos-por-testar-positivo-em-exame-antidoping.ghtml</link>
+      <guid isPermaLink="true">https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/18/jefte-do-palmeiras-e-suspenso-por-dois-anos-por-testar-positivo-em-exame-antidoping.ghtml</guid>
+      <description>Danilo, Lucas Barbosa e saídas; veja o Palmeiras no mercado | Voz do Setorista Palmeiras Jefté, do Palmeiras, foi suspenso por dois anos após testar positivo para o uso de furosemida, substância diurética proibida. A punição foi aplicada nesta sexta-feira, em julgamento no Tribunal de Justiça…</description>
+      <pubDate>Fri, 18 Dec 2026 21:29:42 +0000</pubDate>
+      <category>Palmeiras</category>
+    </item>
+    <item>
+      <title>Grêmio negocia contratação de Bruno Rodrigues, do Palmeiras</title>
+      <link>https://ge.globo.com/rs/futebol/noticia/2026/12/18/gremio-negocia-contratacao-de-bruno-rodrigues-do-palmeiras.ghtml</link>
+      <guid isPermaLink="true">https://ge.globo.com/rs/futebol/noticia/2026/12/18/gremio-negocia-contratacao-de-bruno-rodrigues-do-palmeiras.ghtml</guid>
+      <description>Odorico Roman fala em buscar pelo menos cinco contratações para o Grêmio em 2027 O atacante Bruno Rodrigues, que pertence ao Palmeiras, foi oferecido ao Grêmio, que mantém contatos pela contratação. O clube gaúcho analisa a possibilidade, com boa chance do negócio ocorrer. O jogador de 29 anos…</description>
+      <pubDate>Fri, 18 Dec 2026 21:09:33 +0000</pubDate>
+      <category>Palmeiras</category>
+    </item>
+    <item>
+      <title>Palmeiras acerta renovação de Bruno Bertinato e encaminha permanência de Marcelo Lomba</title>
+      <link>https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/18/palmeiras-acerta-renovacao-de-bruno-bertinato-e-encaminha-permanencia-de-marcelo-lomba.ghtml</link>
+      <guid isPermaLink="true">https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/18/palmeiras-acerta-renovacao-de-bruno-bertinato-e-encaminha-permanencia-de-marcelo-lomba.ghtml</guid>
+      <description>Bruno Bertinato é apresentado como novo goleiro do Palmeiras O Palmeiras acertou a renovação de contrato do goleiro Bruno Bertinato e tem negociações avançadas pela de Marcelo Lomba para 2027. O clube chegou a avaliar alguns atletas para a função, sondando nomes e valores, mas decidiu pela…</description>
+      <pubDate>Fri, 18 Dec 2026 17:57:32 +0000</pubDate>
+      <category>Palmeiras</category>
+    </item>
+    <item>
+      <title>Palmeiras chega ao limite e descarta aumentar proposta por Danilo, do Botafogo; veja valores</title>
+      <link>https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/18/palmeiras-chega-ao-limite-e-descarta-subir-proposta-por-danilo-do-botafogo-veja-valores.ghtml</link>
+      <guid isPermaLink="true">https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/18/palmeiras-chega-ao-limite-e-descarta-subir-proposta-por-danilo-do-botafogo-veja-valores.ghtml</guid>
+      <description>Danilo, Lucas Barbosa e saídas; veja o Palmeiras no mercado | Voz do Setorista Palmeiras O Palmeiras fez apenas uma proposta ao Botafogo e não pretende aumentar os valores para tentar a contratação do volante Danilo. Esse é o posicionamento da diretoria neste momento que, apesar de reforçar o…</description>
+      <pubDate>Fri, 18 Dec 2026 13:29:20 +0000</pubDate>
+      <category>Palmeiras</category>
+    </item>
+    <item>
+      <title>Palmeiras negocia a contratação de Lucas Barbosa, do Bragantino</title>
+      <link>https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/18/palmeiras-negocia-a-contratacao-de-lucas-barbosa-do-bragantino.ghtml</link>
+      <guid isPermaLink="true">https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/18/palmeiras-negocia-a-contratacao-de-lucas-barbosa-do-bragantino.ghtml</guid>
+      <description>Veja gols e outros lances de Lucas Barbosa, meia-atacante na mira do Palmeiras O Palmeiras negocia a contratação de Lucas Barbosa, do Bragantino. Ele tem 25 anos, é canhoto e atua como meia-atacante e extremo, uma das posições que estavam no radar do clube para a temporada de 2027. As conversas…</description>
+      <pubDate>Fri, 18 Dec 2026 11:56:07 +0000</pubDate>
+      <category>Palmeiras</category>
+    </item>
+    <item>
+      <title>Não é só Rômulo: quem o Palmeiras pode negociar em saídas para 2027</title>
+      <link>https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/18/nao-e-so-romulo-quem-o-palmeiras-pode-negociar-em-saidas-para-2027.ghtml</link>
+      <guid isPermaLink="true">https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/18/nao-e-so-romulo-quem-o-palmeiras-pode-negociar-em-saidas-para-2027.ghtml</guid>
+      <description>Camila Alves detalha planejamento do Palmeiras para início da temporada de 2027 Enquanto prepara mudanças no elenco para 2027, o Palmeiras tem atletas com contrato ativo que podem ser negociados com outros clubes. Um deles é o meia Rômulo, envolvido na proposta oferecida ao Botafogo pela…</description>
+      <pubDate>Fri, 18 Dec 2026 07:00:32 +0000</pubDate>
+      <category>Palmeiras</category>
+    </item>
+    <item>
+      <title>Palmeiras x Boca Juniors: veja data e horário dos jogos da Recopa</title>
+      <link>https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/17/palmeiras-x-boca-juniors-veja-data-e-horario-dos-jogos-da-recopa.ghtml</link>
+      <guid isPermaLink="true">https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/17/palmeiras-x-boca-juniors-veja-data-e-horario-dos-jogos-da-recopa.ghtml</guid>
+      <description>Palmeiras é campeão da Libertadores A Conmebol confirmou nesta quinta-feira as datas e horários dos confrontos entre Palmeiras e Boca Juniors pela Recopa, que acontecerá em 2027. A disputa reúne os campeões da Conmebol Libertadores e Copa Sul-Americana de 2026 e será decidida em dois confrontos, de…</description>
+      <pubDate>Thu, 17 Dec 2026 20:54:01 +0000</pubDate>
+      <category>Palmeiras</category>
+    </item>
+    <item>
+      <title>Eduardo Conceição, do Palmeiras, sofre lesão na seleção brasileira sub-17 e passa por cirurgia</title>
+      <link>https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/17/eduardo-conceicao-do-palmeiras-sofre-lesao-na-selecao-brasileira-sub-17-e-passa-por-cirurgia.ghtml</link>
+      <guid isPermaLink="true">https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/17/eduardo-conceicao-do-palmeiras-sofre-lesao-na-selecao-brasileira-sub-17-e-passa-por-cirurgia.ghtml</guid>
+      <description>Aos 25 min do 2º tempo - GOL DO BRASIL! Eduardo Conceição bate forte, colocado, no ângulo Destaque na base do Palmeiras, o atacante Eduardo Conceição, de 17 anos, sofreu uma lesão no menisco do joelho e passou por uma cirurgia nesta semana. Ele se machucou na seleção brasileira, durante a Copa do…</description>
+      <pubDate>Thu, 17 Dec 2026 17:07:50 +0000</pubDate>
+      <category>Palmeiras</category>
+    </item>
+    <item>
+      <title>Abel Ferreira volta ao Brasil para reunião de planejamento no Palmeiras</title>
+      <link>https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/17/abel-ferreira-volta-ao-brasil-para-reuniao-de-planejamento-no-palmeiras.ghtml</link>
+      <guid isPermaLink="true">https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/17/abel-ferreira-volta-ao-brasil-para-reuniao-de-planejamento-no-palmeiras.ghtml</guid>
+      <description>Palmeiras abriu conversas para contratar Danilo, do Botafogo | Voz do Setorista Palmeiras Liberado para férias desde o término da Copa Intercontinental, o técnico Abel Ferreira esteve durante a manhã desta quinta-feira na Academia de Futebol para participar de uma reunião de planejamento do…</description>
+      <pubDate>Thu, 17 Dec 2026 16:36:28 +0000</pubDate>
+      <category>Palmeiras</category>
+    </item>
+    <item>
+      <title>Entenda por que Palmeiras calcula já ter oferecido mais de 20 milhões de euros ao Botafogo por Danilo</title>
+      <link>https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/17/entenda-por-que-palmeiras-calcula-ja-ter-oferecido-mais-de-20-milhoes-de-euros-ao-botafogo-por-danilo.ghtml</link>
+      <guid isPermaLink="true">https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/17/entenda-por-que-palmeiras-calcula-ja-ter-oferecido-mais-de-20-milhoes-de-euros-ao-botafogo-por-danilo.ghtml</guid>
+      <description>Voz do Setorista: Palmeiras vive impasse por Danilo e recebe suspensão de Vitor Roque O Palmeiras entende que a proposta feita ao Botafogo por Danilo já passa de 20 milhões de euros (R$ 123 milhões). O cálculo envolve o valor oferecido em dinheiro e a transferência de Rômulo, destaque do…</description>
+      <pubDate>Thu, 17 Dec 2026 07:00:01 +0000</pubDate>
+      <category>Palmeiras</category>
+    </item>
+    <item>
+      <title>Libertadores 2027: veja classificados, potes do sorteio e datas da competição</title>
+      <link>https://ge.globo.com/ba/futebol/libertadores/noticia/2026/12/16/libertadores-2027-veja-classificados-potes-do-sorteio-e-datas-da-competicao.ghtml</link>
+      <guid isPermaLink="true">https://ge.globo.com/ba/futebol/libertadores/noticia/2026/12/16/libertadores-2027-veja-classificados-potes-do-sorteio-e-datas-da-competicao.ghtml</guid>
+      <description>Seleção debate novas regras da Taça Libertadores 2027 Com o título do Santa Fe (COL) no Torneio Finalización nesta quarta-feira, a Libertadores conheceu os 28 clubes classificados para a fase de grupos da edição de 2027. Com isso, restam apenas as quatro vagas destinadas aos times que chegam das…</description>
+      <pubDate>Thu, 17 Dec 2026 02:44:59 +0000</pubDate>
+      <category>Palmeiras</category>
+    </item>
+    <item>
+      <title>CBF divulga calendário do futebol feminino para 2027; veja as novidades</title>
+      <link>https://ge.globo.com/mg/futebol/futebol-feminino/noticia/2026/12/16/cbf-divulga-calendario-do-futebol-feminino-para-2027-veja-as-novidades.ghtml</link>
+      <guid isPermaLink="true">https://ge.globo.com/mg/futebol/futebol-feminino/noticia/2026/12/16/cbf-divulga-calendario-do-futebol-feminino-para-2027-veja-as-novidades.ghtml</guid>
+      <description>Representante da FIFA defende futebol feminino como ativo econômico para os clubes A Confederação Brasileira de Futebol (CBF) anunciou, nesta quarta-feira, o calendário do futebol feminino para 2027. A temporada de competições nacionais começa no dia 30 de janeiro, com a Supercopa, e termina em 14…</description>
+      <pubDate>Thu, 17 Dec 2026 00:17:31 +0000</pubDate>
+      <category>Palmeiras</category>
+    </item>
+    <item>
+      <title>Palmeiras inicia preparativos para Copa São Paulo sem cinco atletas que devem jogar Paulistão</title>
+      <link>https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/16/palmeiras-inicia-preparativos-para-copa-sao-paulo-sem-cinco-atletas-que-devem-jogar-paulistao.ghtml</link>
+      <guid isPermaLink="true">https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/16/palmeiras-inicia-preparativos-para-copa-sao-paulo-sem-cinco-atletas-que-devem-jogar-paulistao.ghtml</guid>
+      <description>Palmeiras terá reapresentação antecipada para partes dos jogadores pensando em 2027 O Palmeiras sub-20 se reapresentou nesta quarta-feira, na Academia de Futebol, para iniciar os preparativos de olho na estreia da Copa São Paulo. Cinco jogadores que teriam idade para disputar a competição não…</description>
+      <pubDate>Wed, 16 Dec 2026 18:21:31 +0000</pubDate>
+      <category>Palmeiras</category>
+    </item>
+    <item>
+      <title>Técnico do Mamelodi explica diferença entre PSG e Palmeiras após vice-campeonato; veja vídeo</title>
+      <link>https://ge.globo.com/futebol/futebol-internacional/noticia/2026/12/16/tecnico-do-mamelodi-diferencia-rivais-com-o-psg-nao-da-para-competir-o-palmeiras-era-mais-fisico.ghtml</link>
+      <guid isPermaLink="true">https://ge.globo.com/futebol/futebol-internacional/noticia/2026/12/16/tecnico-do-mamelodi-diferencia-rivais-com-o-psg-nao-da-para-competir-o-palmeiras-era-mais-fisico.ghtml</guid>
+      <description>PSG 2 x 0 Mamelodi Sundowns | Melhores momentos | Final | Copa Intercontinental 2026 Deu a lógica na final da Copa Intercontinental, e o PSG venceu o Mamelodi Sundowns por 2 a 0 com facilidade, sagrando-se bicampeão mundial. Miguel Cardoso, técnico da equipe sul-africana, mostrou-se muito orgulhoso…</description>
+      <pubDate>Wed, 16 Dec 2026 18:19:28 +0000</pubDate>
+      <category>Palmeiras</category>
+    </item>
+    <item>
+      <title>Vitor Roque, do Palmeiras, é punido com um jogo de suspensão por expulsão na final da Copa do Brasil</title>
+      <link>https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/16/vitor-roque-e-punido-pelo-stjd-com-um-jogo-de-suspensao-por-expulsao-na-final-da-copa-do-brasil.ghtml</link>
+      <guid isPermaLink="true">https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/16/vitor-roque-e-punido-pelo-stjd-com-um-jogo-de-suspensao-por-expulsao-na-final-da-copa-do-brasil.ghtml</guid>
+      <description>Veja a expulsão de Vitor Roque na final da Copa do Brasil O atacante Vitor Roque foi punido pelo Superior Tribunal de Justiça Desportiva, nesta quarta-feira, com um jogo de suspensão pela expulsão na final da Copa do Brasil contra o Grêmio, que terminou em vitória do Palmeiras por 2 a 1. Ele…</description>
+      <pubDate>Wed, 16 Dec 2026 15:59:29 +0000</pubDate>
       <category>Palmeiras</category>
     </item>
   </channel>
