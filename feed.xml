@@ -3,10 +3,18 @@
   <channel>
     <title>Palmeiras no ge — notícias</title>
     <link>https://ge.globo.com/futebol/times/palmeiras/</link>
-    <description>Manchetes do Palmeiras publicadas no ge, atualizadas diariamente. Cada item leva à matéria completa na fonte.</description>
+    <description>Manchetes do Palmeiras publicadas no ge. Cada item leva à matéria completa na fonte.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Wed, 23 Dec 2026 19:10:41 -0300</lastBuildDate>
-    <ttl>1440</ttl>
+    <lastBuildDate>Wed, 23 Dec 2026 20:14:13 -0300</lastBuildDate>
+    <ttl>60</ttl>
+    <item>
+      <title>Resumo da Central: Vini Jr sonha com o Fla, Pezzolano no Botafogo e Palmeiras fecha com ex-Cruzeiro</title>
+      <link>https://ge.globo.com/pe/futebol/noticia/2026/12/23/resumo-da-central-vini-jr-sonha-com-o-flamengo-pezzolano-no-botafogo-e-palmeiras-fecha-com-joia-do-cruzeiro.ghtml</link>
+      <guid isPermaLink="true">https://ge.globo.com/pe/futebol/noticia/2026/12/23/resumo-da-central-vini-jr-sonha-com-o-flamengo-pezzolano-no-botafogo-e-palmeiras-fecha-com-joia-do-cruzeiro.ghtml</guid>
+      <description>Danilo fica no Botafogo pra Série B? Central do Mercado atualiza situação do jogador A quarta-feira foi de revelações no mercado de transferências. O Palmeiras não só decidiu manter peça importante do seu ataque para 2027, apesar da queda de rendimento, como também acertou com dois novos nomes. Um,…</description>
+      <pubDate>Wed, 23 Dec 2026 23:00:27 +0000</pubDate>
+      <category>Palmeiras</category>
+    </item>
     <item>
       <title>Palmeiras acerta com revelação ex-Cruzeiro para o sub-20 e busca atacante do Grêmio</title>
       <link>https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/23/palmeiras-acerta-com-revelacao-ex-cruzeiro-para-o-sub-20-e-busca-atacante-do-gremio.ghtml</link>
@@ -397,14 +405,6 @@
       <guid isPermaLink="true">https://ge.globo.com/futebol/futebol-internacional/noticia/2026/12/16/tecnico-do-mamelodi-diferencia-rivais-com-o-psg-nao-da-para-competir-o-palmeiras-era-mais-fisico.ghtml</guid>
       <description>PSG 2 x 0 Mamelodi Sundowns | Melhores momentos | Final | Copa Intercontinental 2026 Deu a lógica na final da Copa Intercontinental, e o PSG venceu o Mamelodi Sundowns por 2 a 0 com facilidade, sagrando-se bicampeão mundial. Miguel Cardoso, técnico da equipe sul-africana, mostrou-se muito orgulhoso…</description>
       <pubDate>Wed, 16 Dec 2026 18:19:28 +0000</pubDate>
-      <category>Palmeiras</category>
-    </item>
-    <item>
-      <title>Vitor Roque, do Palmeiras, é punido com um jogo de suspensão por expulsão na final da Copa do Brasil</title>
-      <link>https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/16/vitor-roque-e-punido-pelo-stjd-com-um-jogo-de-suspensao-por-expulsao-na-final-da-copa-do-brasil.ghtml</link>
-      <guid isPermaLink="true">https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/16/vitor-roque-e-punido-pelo-stjd-com-um-jogo-de-suspensao-por-expulsao-na-final-da-copa-do-brasil.ghtml</guid>
-      <description>Veja a expulsão de Vitor Roque na final da Copa do Brasil O atacante Vitor Roque foi punido pelo Superior Tribunal de Justiça Desportiva, nesta quarta-feira, com um jogo de suspensão pela expulsão na final da Copa do Brasil contra o Grêmio, que terminou em vitória do Palmeiras por 2 a 1. Ele…</description>
-      <pubDate>Wed, 16 Dec 2026 15:59:29 +0000</pubDate>
       <category>Palmeiras</category>
     </item>
   </channel>
