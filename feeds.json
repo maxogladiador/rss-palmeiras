@@ -47,7 +47,8 @@
       "pagina_fallback": "https://www.hardmob.com.br/forums/407-Promocoes?pp=30&daysprune=14&sort=lastpost&order=desc",
       "palavras_chave": [],
       "slug": "hardmob-promocoes",
-      "titulo": "Promoções hardMOB"
+      "titulo": "Promoções hardMOB",
+      "telegram_canal": "https://t.me/s/hardmoboficial"
     }
   ]
 }

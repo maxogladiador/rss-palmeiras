@@ -135,6 +135,56 @@ class ColetorDeLinks(HTMLParser):
                 )
 
 
+def ler_telegram(conteudo):
+    """Lê a página pública de um canal do Telegram (t.me/s/<canal>).
+
+    Cada mensagem vira um item: primeira linha é o título, o restante
+    (preço, condições) vira o resumo, e o link é o do tópico citado.
+    Serve de reserva quando o site de origem bloqueia a leitura
+    automática (ex.: 403 para o servidor do GitHub Actions).
+    """
+    texto_html = conteudo.decode("utf-8", errors="replace")
+    itens = []
+    for bloco in texto_html.split("tgme_widget_message_wrap")[1:]:
+        casamento = re.search(
+            r'tgme_widget_message_text[^>]*>(.*?)</div>', bloco, re.DOTALL
+        )
+        if not casamento:
+            continue
+        bruto = re.sub(r"<br\s*/?>", "\n", casamento.group(1))
+        links = re.findall(r'href="(https?://[^"]+)"', bruto)
+        linhas = [
+            limpar_texto(linha)
+            for linha in re.sub(r"<[^>]+>", " ", bruto).splitlines()
+        ]
+        linhas = [linha for linha in linhas if linha and not linha.startswith("http")]
+        if not linhas:
+            continue
+        link = next(
+            (u for u in links if "/threads/" in u),
+            next((u for u in links if "t.me/" not in u), ""),
+        )
+        if not link:
+            continue
+        data = None
+        casamento_data = re.search(r'datetime="([^"]+)"', bloco)
+        if casamento_data:
+            try:
+                data = datetime.fromisoformat(casamento_data.group(1))
+            except ValueError:
+                data = None
+        itens.append(
+            {
+                "titulo": linhas[0],
+                "link": link_canonico(link),
+                "resumo": resumir(" ".join(linhas[1:])),
+                "data": data,
+                "guid": "",
+            }
+        )
+    return itens
+
+
 def menciona(item, palavras):
     junto = f"{item['titulo']} {item['resumo']} {item['link']}".lower()
     return any(palavra in junto for palavra in palavras)
@@ -171,6 +221,16 @@ def buscar_itens(config):
             erros.append(f"{pagina}: nenhum link encontrado")
         except Exception as erro:
             erros.append(f"{pagina}: {erro}")
+
+    canal = config.get("telegram_canal")
+    if canal:
+        try:
+            itens = ler_telegram(baixar(canal))
+            if itens:
+                return itens, f"canal do Telegram ({canal})"
+            erros.append(f"{canal}: nenhuma mensagem aproveitável")
+        except Exception as erro:
+            erros.append(f"{canal}: {erro}")
 
     raise RuntimeError("nenhuma fonte respondeu:\n- " + "\n- ".join(erros))
 
