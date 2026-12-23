@@ -1,0 +1,42 @@
+name: Atualizar feed RSS
+
+on:
+  schedule:
+    # Todo dia às 08:00 no horário de Fortaleza (UTC-3) = 11:00 UTC.
+    # O GitHub pode atrasar alguns minutos em horários de pico.
+    - cron: "0 11 * * *"
+  workflow_dispatch: {} # permite rodar na mão, pelo botão em Actions
+
+permissions:
+  contents: write # para gravar o feed.xml atualizado no repositório
+
+concurrency:
+  group: atualizar-feed
+  cancel-in-progress: false
+
+jobs:
+  atualizar:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Baixar o repositório
+        uses: actions/checkout@v4
+
+      - name: Preparar o Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Gerar o feed.xml com as notícias do dia
+        run: python3 gerar_feed.py
+
+      - name: Gravar o feed atualizado (só se mudou)
+        run: |
+          if git diff --quiet -- feed.xml; then
+            echo "Sem notícias novas: feed.xml continua igual."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add feed.xml
+          git commit -m "Atualiza feed RSS do Palmeiras ($(date -u +%F))"
+          git push
