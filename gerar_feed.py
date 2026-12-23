@@ -236,7 +236,9 @@ def montar_feed(itens, agora):
     )
     campo(canal, "language", "pt-BR")
     campo(canal, "lastBuildDate", format_datetime(agora))
-    campo(canal, "ttl", "1440")  # leitores: reler no máximo 1x por dia
+    # Leitores: reler a cada hora. O feed muda 1x por dia (08:00), e assim
+    # eles pegam as manchetes novas logo depois, sem esperar um dia inteiro.
+    campo(canal, "ttl", "60")
 
     endereco_feed = os.environ.get("FEED_URL", "").strip()
     if endereco_feed:
