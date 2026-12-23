@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Promoções hardMOB</title>
+    <link>https://www.hardmob.com.br/forums/407-Promocoes?s=&amp;pp=30&amp;daysprune=14&amp;sort=lastpost&amp;order=desc&amp;styleid=120</link>
+    <description>Tópicos recentes da sala Promoções do fórum hardMOB, ordenados pela última mensagem. Cada item leva ao tópico completo na fonte.</description>
+    <language>pt-BR</language>
+    <lastBuildDate>Wed, 23 Dec 2026 20:00:00 -0300</lastBuildDate>
+    <ttl>60</ttl>
+    <item>
+      <title>Feed ativado: as promoções do hardMOB chegam aqui</title>
+      <link>https://www.hardmob.com.br/forums/407-Promocoes</link>
+      <guid isPermaLink="false">urn:rss-multi:ativacao:hardmob-promocoes</guid>
+      <description>Este item some na primeira atualização. A partir dela, o feed traz os tópicos recentes da sala Promoções do hardMOB.</description>
+      <pubDate>Wed, 23 Dec 2026 20:00:00 -0300</pubDate>
+      <category>Promoções</category>
+    </item>
+  </channel>
+</rss>

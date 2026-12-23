@@ -1,75 +1,51 @@
-# Feed RSS — Palmeiras no ge
+# Meus feeds RSS
 
-Feed RSS com as manchetes do Palmeiras publicadas em
-<https://ge.globo.com/futebol/times/palmeiras/>, atualizado **uma vez por dia,
-sozinho**, pelo GitHub Actions. Cada item traz título, data, resumo curto e o
-link para a matéria completa no ge (o texto integral não é copiado).
+Central pessoal de feeds RSS, atualizada automaticamente pelo GitHub Actions
+**de hora em hora**. Cada feed é um arquivo `.xml` neste repositório:
 
-## Como publicar (GitHub Pages)
+| Feed | Arquivo | Fonte |
+| --- | --- | --- |
+| Palmeiras no ge — notícias | `feed.xml` | RSS oficial do ge |
+| Promoções hardMOB | `hardmob-promocoes.xml` | RSS do fórum hardMOB (`external.php`, sala 407) |
 
-1. Crie um repositório novo no GitHub (público), por exemplo `rss-palmeiras`.
-2. Envie **todos os arquivos deste pacote** para a raiz do repositório,
-   incluindo a pasta `.github` (é ela que faz a atualização diária).
-   - Pela web: **Add file → Upload files** e arraste os arquivos.
-     Atenção: no upload pela web a pasta `.github` às vezes não sobe;
-     se não subir, crie o arquivo `.github/workflows/atualizar-feed.yml`
-     pelo **Add file → Create new file** e cole o conteúdo dele.
-3. Ative o site: **Settings → Pages → Source: Deploy from a branch →
-   Branch: `main`, pasta `/ (root)` → Save**.
-4. Rode a primeira atualização na mão: aba **Actions →
-   Atualizar feed RSS → Run workflow**. Em 1–2 minutos o `feed.xml`
-   do repositório passa a ter as notícias do dia (o item "Feed ativado"
-   some nessa hora).
-5. Assine no seu leitor de RSS (Feedly, Inoreader etc.) o endereço:
+Endereços para assinar no leitor (Feedbro, Feedly, Telegram etc.):
 
-   `https://SEU-USUARIO.github.io/rss-palmeiras/feed.xml`
+- `https://maxogladiador.github.io/rss-palmeiras/feed.xml`
+- `https://maxogladiador.github.io/rss-palmeiras/hardmob-promocoes.xml`
 
-   (troque pelo seu usuário e pelo nome do repositório).
+## Como atualizar este repositório para a versão multi-feed
 
-Daí em diante, todo dia às **08:00 (horário de Fortaleza)** o GitHub roda o
-script, atualiza o `feed.xml` e republica. Você não precisa fazer nada.
+Envie os arquivos deste pacote para a raiz do repositório, substituindo os
+de mesmo nome — **inclusive a pasta `.github`** (se o upload pela web não a
+levar, edite `.github/workflows/atualizar-feed.yml` na mão e cole o conteúdo
+novo). O `feed.xml` atual **não** está no pacote de propósito: ele já tem as
+manchetes e continua intacto, no mesmo endereço de sempre. O antigo
+`gerar_feed.py` pode ser apagado; quem trabalha agora é o `gerar_feeds.py`.
 
-## Como o script busca as notícias
+Depois, rode uma vez na mão: **Actions → Atualizar feeds RSS → Run workflow**.
+O item “Feed ativado” das promoções some e entram os tópicos recentes.
 
-O `gerar_feed.py` tenta, nesta ordem:
+## Como funciona
 
-1. O RSS oficial do ge para o time:
-   `https://ge.globo.com/rss/ge/futebol/times/palmeiras/`
-2. O RSS de futebol e o RSS geral do ge, filtrando só itens do Palmeiras.
-3. Os links de notícias da própria página do Palmeiras no ge.
-
-As notícias novas se juntam às anteriores (sem repetir, até 50 itens).
-Se um dia nenhuma fonte responder, o `feed.xml` anterior é mantido e a
-execução aparece como falha na aba **Actions** — nunca sai feed vazio.
-
-## Testar no seu computador (opcional)
-
-Com Python 3.9+ instalado, na pasta do pacote:
-
-```bash
-python3 gerar_feed.py
-```
-
-Ele imprime qual fonte respondeu e quantas notícias encontrou, e regrava o
-`feed.xml` ao lado dele.
+- `feeds.json` é a lista de configuração: nome, arquivo, título, fontes RSS
+  e página de reserva de cada feed. **Feed novo = um bloco a mais nessa lista**
+  (e um arquivo `.xml` inicial, que pode ser cópia do das promoções trocando
+  título e link).
+- `gerar_feeds.py` lê a lista e gera todos os feeds. Para cada um, tenta as
+  fontes RSS oficiais e, se nenhuma responder, os links da página. Itens
+  novos se juntam aos anteriores sem repetir (até 50 por feed), e o arquivo
+  só é regravado se algo mudou — por isso rodar de hora em hora não gera
+  commit à toa.
+- Se um site falhar num dia, aquele feed mantém o arquivo anterior e a falha
+  aparece como aviso amarelo na aba **Actions**; os outros atualizam normal.
+- Só entram título, link, data e resumo curto. O conteúdo completo fica na
+  fonte, para onde cada item aponta. Uso pessoal.
 
 ## Ajustes comuns
 
-- **Outro horário:** em `.github/workflows/atualizar-feed.yml`, a linha
-  `cron: "0 11 * * *"` está em UTC. Para 07:00 de Fortaleza, use `"0 10 * * *"`;
-  para 20:00, `"0 23 * * *"`.
-- **Mais de uma vez por dia:** `"0 11,23 * * *"` roda às 08:00 e às 20:00
-  de Fortaleza. (O padrão entregue é 1x por dia, como pedido.)
-- **Avisos do GitHub:** execuções agendadas podem atrasar alguns minutos.
-  Em repositórios sem nenhuma atividade por 60 dias, o GitHub pode pausar
-  os agendamentos — como este repositório recebe um commit a cada dia com
-  notícia nova, isso não deve acontecer; se pausar, basta rodar uma vez
-  na mão em **Actions**.
-
-## Observações
-
-- Uso pessoal: são só manchetes, resumos curtos e links para a fonte.
-- Se o ge bloquear o acesso vindo dos servidores do GitHub algum dia,
-  a execução falha na aba **Actions** e o feed fica com as últimas notícias
-  boas. Nesse caso, rode `python3 gerar_feed.py` no seu computador e envie
-  o `feed.xml` atualizado — ou me mande o registro da falha que eu ajusto.
+- **Frequência:** em `.github/workflows/atualizar-feed.yml`, `cron: "5 * * * *"`
+  é de hora em hora. Para voltar a 1x por dia às 08:00 de Fortaleza, use
+  `"0 11 * * *"` (o horário do cron é UTC). Promoções vencem rápido, por
+  isso o padrão aqui é de hora em hora.
+- **Repositório público:** no plano gratuito do GitHub, o Pages só publica a
+  partir de repositório público. Não há segredo nenhum nestes arquivos.

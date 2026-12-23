@@ -1,0 +1,53 @@
+{
+  "feeds": [
+    {
+      "arquivo": "feed.xml",
+      "categoria": "Palmeiras",
+      "descricao": "Manchetes do Palmeiras publicadas no ge. Cada item leva à matéria completa na fonte.",
+      "fontes_rss": [
+        {
+          "filtro": "maioria",
+          "url": "https://ge.globo.com/rss/ge/futebol/times/palmeiras/"
+        },
+        {
+          "filtro": "palavras",
+          "url": "https://ge.globo.com/rss/ge/futebol/"
+        },
+        {
+          "filtro": "palavras",
+          "url": "https://ge.globo.com/rss/ge/"
+        }
+      ],
+      "max_itens": 50,
+      "padrao_link": "/noticia/",
+      "pagina": "https://ge.globo.com/futebol/times/palmeiras/",
+      "pagina_fallback": "https://ge.globo.com/futebol/times/palmeiras/",
+      "palavras_chave": [
+        "palmeiras",
+        "verdão",
+        "verdao",
+        "alviverde"
+      ],
+      "slug": "palmeiras",
+      "titulo": "Palmeiras no ge — notícias"
+    },
+    {
+      "arquivo": "hardmob-promocoes.xml",
+      "categoria": "Promoções",
+      "descricao": "Tópicos recentes da sala Promoções do fórum hardMOB, ordenados pela última mensagem. Cada item leva ao tópico completo na fonte.",
+      "fontes_rss": [
+        {
+          "filtro": "todas",
+          "url": "https://www.hardmob.com.br/external.php?type=RSS2&forumids=407&count=30&lastpost=1"
+        }
+      ],
+      "max_itens": 50,
+      "padrao_link": "/threads/",
+      "pagina": "https://www.hardmob.com.br/forums/407-Promocoes?s=&pp=30&daysprune=14&sort=lastpost&order=desc&styleid=120",
+      "pagina_fallback": "https://www.hardmob.com.br/forums/407-Promocoes?pp=30&daysprune=14&sort=lastpost&order=desc",
+      "palavras_chave": [],
+      "slug": "hardmob-promocoes",
+      "titulo": "Promoções hardMOB"
+    }
+  ]
+}
