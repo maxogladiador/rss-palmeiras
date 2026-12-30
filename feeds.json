@@ -47,8 +47,22 @@
       "pagina_fallback": "https://www.hardmob.com.br/forums/407-Promocoes?pp=30&daysprune=14&sort=lastpost&order=desc",
       "palavras_chave": [],
       "slug": "hardmob-promocoes",
-      "titulo": "Promoções hardMOB",
-      "telegram_canal": "https://t.me/s/hardmoboficial"
+      "telegram_canal": "https://t.me/s/hardmoboficial",
+      "titulo": "Promoções hardMOB"
+    },
+    {
+      "arquivo": "vagas-fortaleza.xml",
+      "categoria": "Vagas",
+      "descricao": "Vagas de emprego em Fortaleza no Vagas.com.br, das mais recentes para as mais antigas. Cada item leva à vaga completa na fonte.",
+      "fontes_rss": [],
+      "max_itens": 50,
+      "padrao_link": "/vagas/v",
+      "pagina": "https://www.vagas.com.br/vagas-de-Fortaleza?ordenar_por=mais_recentes",
+      "pagina_fallback": "https://www.vagas.com.br/vagas-de-Fortaleza?ordenar_por=mais_recentes",
+      "palavras_chave": [],
+      "slug": "vagas-fortaleza",
+      "tipo": "vagas",
+      "titulo": "Vagas em Fortaleza — Vagas.com.br"
     }
   ]
 }

@@ -135,6 +135,140 @@ class ColetorDeLinks(HTMLParser):
                 )
 
 
+def _data_da_vaga(textos, agora):
+    """Data de publicação a partir dos textos do card da vaga.
+
+    O Vagas.com.br mostra data relativa nos primeiros dias
+    ("Há 2 dias", "Há 5 horas") e depois DD/MM/AAAA. Data relativa
+    vira aproximação a partir do momento da coleta; sem data
+    reconhecível, devolve None e vale a data da primeira coleta.
+    """
+    junto = " ".join(textos)
+    casamento = re.search(r"\b(\d{2})/(\d{2})/(\d{4})\b", junto)
+    if casamento:
+        dia, mes, ano = (int(parte) for parte in casamento.groups())
+        try:
+            return datetime(ano, mes, dia, tzinfo=FUSO)
+        except ValueError:
+            return None
+    casamento = re.search(
+        r"h[áa]\s+(\d+)\s+(hora|horas|dia|dias|semana|semanas|m[êe]s|meses)",
+        junto,
+        re.IGNORECASE,
+    )
+    if casamento and agora is not None:
+        quantidade, unidade = int(casamento.group(1)), casamento.group(2).lower()
+        if unidade.startswith("hora"):
+            return agora - timedelta(hours=quantidade)
+        if unidade.startswith("dia"):
+            return agora - timedelta(days=quantidade)
+        if unidade.startswith("semana"):
+            return agora - timedelta(weeks=quantidade)
+        return agora - timedelta(days=30 * quantidade)
+    if agora is not None and re.search(r"\bhoje\b", junto, re.IGNORECASE):
+        return agora
+    if agora is not None and re.search(r"\bontem\b", junto, re.IGNORECASE):
+        return agora - timedelta(days=1)
+    return None
+
+
+class ColetorDeVagas(HTMLParser):
+    """Coleta vagas de uma página de listagem do Vagas.com.br.
+
+    Estrutura observada na página pública (2026-12-30): cada vaga é
+    um <h2> com link /vagas/v<número>/<slug> contendo só o título;
+    em seguida, como textos do mesmo card e nesta ordem, vêm
+    empresa, nível, trecho da descrição, local e data. O coletor
+    não depende de classes CSS: ancora no link da vaga e lê os
+    textos seguintes até a data ou até a próxima vaga.
+    """
+
+    def __init__(self, pagina, agora=None):
+        super().__init__(convert_charrefs=True)
+        self.pagina = pagina
+        self.agora = agora
+        self.itens = []
+        self._em_h2 = False
+        self._href = None
+        self._titulo = []
+        self._atual = None
+        self._ignorar = 0
+
+    def handle_starttag(self, tag, attrs):
+        if tag in ("script", "style", "noscript"):
+            self._ignorar += 1
+        elif tag == "h2":
+            self._em_h2 = True
+        elif tag == "a" and self._em_h2:
+            href = dict(attrs).get("href") or ""
+            if re.search(r"/vagas/v\d+/", href):
+                self._href = href
+                self._titulo = []
+
+    def handle_data(self, dados):
+        if self._ignorar:
+            return
+        if self._href is not None:
+            self._titulo.append(dados)
+        elif self._atual is not None and not self._atual["_fechado"]:
+            texto = limpar_texto(dados)
+            if texto and texto not in self._atual["_textos"][-1:]:
+                self._atual["_textos"].append(texto)
+                if _data_da_vaga([texto], self.agora) is not None:
+                    self._atual["_fechado"] = True
+                elif len(self._atual["_textos"]) >= 14:
+                    self._atual["_fechado"] = True
+
+    def handle_endtag(self, tag):
+        if tag in ("script", "style", "noscript") and self._ignorar:
+            self._ignorar -= 1
+        elif tag == "a" and self._href is not None:
+            titulo = limpar_texto(" ".join(self._titulo))
+            link = link_canonico(urljoin(self.pagina, self._href))
+            self._href, self._titulo = None, []
+            if titulo and all(item["link"] != link for item in self.itens):
+                self._atual = {
+                    "titulo": titulo,
+                    "link": link,
+                    "resumo": "",
+                    "data": None,
+                    "guid": "",
+                    "_textos": [],
+                    "_fechado": False,
+                }
+                self.itens.append(self._atual)
+        elif tag == "h2":
+            self._em_h2 = False
+
+    def finalizar(self):
+        for item in self.itens:
+            textos = item.pop("_textos")
+            item.pop("_fechado")
+            item["data"] = _data_da_vaga(textos, self.agora)
+            # A data não entra no resumo; o resto (empresa, nível,
+            # descrição, local) entra, sem repetir trechos.
+            uteis = []
+            for texto in textos:
+                if _data_da_vaga([texto], self.agora) is not None:
+                    continue
+                if texto not in uteis:
+                    uteis.append(texto)
+            if uteis and len(uteis[0]) <= 60:
+                # Primeiro texto do card é a empresa: vai para o
+                # título, para o leitor mostrar "Cargo — Empresa".
+                item["titulo"] = f"{item['titulo']} — {uteis[0]}"
+            # O local vem fragmentado ("Fortaleza" + "/ CE"): junta
+            # fragmentos que começam com "/" ao trecho anterior.
+            partes = []
+            for texto in uteis:
+                if partes and texto.startswith("/"):
+                    partes[-1] = f"{partes[-1]} {texto}"
+                else:
+                    partes.append(texto)
+            item["resumo"] = resumir(" • ".join(partes))
+        return self.itens
+
+
 def ler_telegram(conteudo):
     """Lê a página pública de um canal do Telegram (t.me/s/<canal>).
 
@@ -190,7 +324,7 @@ def menciona(item, palavras):
     return any(palavra in junto for palavra in palavras)
 
 
-def buscar_itens(config):
+def buscar_itens(config, agora=None):
     erros = []
     palavras = config.get("palavras_chave") or []
     for fonte in config.get("fontes_rss") or []:
@@ -214,11 +348,20 @@ def buscar_itens(config):
     pagina = config.get("pagina_fallback")
     if pagina:
         try:
-            coletor = ColetorDeLinks(pagina, config.get("padrao_link", "/"))
-            coletor.feed(baixar(pagina).decode("utf-8", errors="replace"))
-            if coletor.itens:
-                return coletor.itens, f"página ({pagina})"
-            erros.append(f"{pagina}: nenhum link encontrado")
+            conteudo = baixar(pagina).decode("utf-8", errors="replace")
+            if config.get("tipo") == "vagas":
+                coletor = ColetorDeVagas(pagina, agora)
+                coletor.feed(conteudo)
+                itens = coletor.finalizar()
+                if itens:
+                    return itens, f"página de vagas ({pagina})"
+                erros.append(f"{pagina}: nenhuma vaga encontrada")
+            else:
+                coletor = ColetorDeLinks(pagina, config.get("padrao_link", "/"))
+                coletor.feed(conteudo)
+                if coletor.itens:
+                    return coletor.itens, f"página ({pagina})"
+                erros.append(f"{pagina}: nenhum link encontrado")
         except Exception as erro:
             erros.append(f"{pagina}: {erro}")
 
@@ -301,7 +444,7 @@ def sem_data_de_geracao(conteudo):
 
 def processar(config, agora):
     arquivo = PASTA / config["arquivo"]
-    novos, fonte = buscar_itens(config)
+    novos, fonte = buscar_itens(config, agora)
     itens = juntar(
         novos, ler_anterior(arquivo), agora, config.get("max_itens", 50)
     )

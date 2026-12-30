@@ -6,12 +6,35 @@ Central pessoal de feeds RSS, atualizada automaticamente pelo GitHub Actions
 | Feed | Arquivo | Fonte |
 | --- | --- | --- |
 | Palmeiras no ge — notícias | `feed.xml` | RSS oficial do ge |
-| Promoções hardMOB | `hardmob-promocoes.xml` | RSS do fórum hardMOB (`external.php`, sala 407) |
+| Promoções hardMOB | `hardmob-promocoes.xml` | RSS do fórum hardMOB (sala 407); se o site bloquear a leitura automática (403), usa o canal público do Telegram `@hardmoboficial` |
+| Vagas em Fortaleza | `vagas-fortaleza.xml` | Página pública do Vagas.com.br (mais recentes); o site não tem RSS próprio, então o gerador lê os links das vagas da listagem |
 
 Endereços para assinar no leitor (Feedbro, Feedly, Telegram etc.):
 
 - `https://maxogladiador.github.io/rss-palmeiras/feed.xml`
 - `https://maxogladiador.github.io/rss-palmeiras/hardmob-promocoes.xml`
+- `https://maxogladiador.github.io/rss-palmeiras/vagas-fortaleza.xml`
+
+## Como adicionar o feed de vagas (pacote de 2026-12-30)
+
+Envie os arquivos deste pacote para a raiz do repositório `rss-palmeiras`,
+substituindo os de mesmo nome — **inclusive a pasta `.github`**. O pacote
+**não** traz `feed.xml` nem `hardmob-promocoes.xml` de propósito: os dois
+feeds atuais ficam intactos, nos mesmos endereços. O arquivo novo é
+`vagas-fortaleza.xml` (começa com as 2 vagas mais recentes conferidas em
+30/12/2026; a primeira execução completa a lista).
+
+Depois, rode uma vez na mão: **Actions → Atualizar feeds RSS → Run workflow**
+e confira no log a linha `[vagas-fortaleza] fonte: página de vagas ...`.
+Se aparecer aviso de falha com `HTTP Error 403`, o Vagas.com.br bloqueou a
+leitura a partir do GitHub (como aconteceu com o hardMOB) e o feed mantém
+os itens iniciais até montarmos uma fonte reserva — os outros feeds não
+são afetados.
+
+Para assinar no Feedbro: botão de adicionar (não o da pré-visualização),
+endereço completo terminando em `vagas-fortaleza.xml`, **Proxy: Nenhum**,
+intervalo de escaneamento de 30 minutos. Sucesso é as vagas aparecerem na
+lista lateral, uma por uma, com status OK.
 
 ## Como atualizar este repositório para a versão multi-feed
 

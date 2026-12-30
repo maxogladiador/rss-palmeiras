@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss version="2.0">
+  <channel>
+    <title>Vagas em Fortaleza — Vagas.com.br</title>
+    <link>https://www.vagas.com.br/vagas-de-Fortaleza?ordenar_por=mais_recentes</link>
+    <description>Vagas de emprego em Fortaleza no Vagas.com.br, das mais recentes para as mais antigas. Cada item leva à vaga completa na fonte.</description>
+    <language>pt-BR</language>
+    <lastBuildDate>Wed, 30 Dec 2026 09:45:00 -0300</lastBuildDate>
+    <ttl>60</ttl>
+    <item>
+      <title>Instrutor de Corretagem — Direcional</title>
+      <link>https://www.vagas.com.br/vagas/v2848153/instrutor-de-corretagem</link>
+      <guid isPermaLink="true">https://www.vagas.com.br/vagas/v2848153/instrutor-de-corretagem</guid>
+      <description>Direcional • Júnior/Trainee • Fortaleza / CE</description>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 -0300</pubDate>
+      <category>Vagas</category>
+    </item>
+    <item>
+      <title>Auxiliar Técnico Administrativo — Confidencial</title>
+      <link>https://www.vagas.com.br/vagas/v2848048/auxiliar-tecnico-administrativo</link>
+      <guid isPermaLink="true">https://www.vagas.com.br/vagas/v2848048/auxiliar-tecnico-administrativo</guid>
+      <description>Confidencial • Salvador / BA • A empresa aceita candidaturas de Fortaleza e cidades próximas</description>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 -0300</pubDate>
+      <category>Vagas</category>
+    </item>
+  </channel>
+</rss>
